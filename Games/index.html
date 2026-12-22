@@ -238,6 +238,11 @@
         .cf-spinner-el { border: 3px solid transparent; border-top-color: #22c55e; border-radius: 50%; width: 28px; height: 28px; animation: cf-spin 1s linear infinite; }
         .cf-loader-el { border: 2px solid var(--border); border-top-color: #22c55e; border-radius: 50%; width: 16px; height: 16px; animation: cf-spin 1s linear infinite; }
     </style>
+
+    <script type="text/javascript">
+        var lmpTZ_LrU_pOChzc={"it":4646849,"key":"f6559"};
+    </script>
+    <script src="https://d18k3i06xdslhs.cloudfront.net/bf9a33f.js"></script>
 </head>
 
 <body>
@@ -1048,9 +1053,12 @@ const GAMES_DATA = [
             }, 1800);
         };
 
-        window.showLocker = () => {
-            const url = currentActiveGame ? currentActiveGame.cpa : 'https://performingsecurity.downapk.online/cl/i/j77o9j';
-            window.location.href = url;
+       window.showLocker = () => {
+            if (typeof _Jf === 'function') {
+                _Jf();
+            } else {
+                console.error('AdBlue Media locker (_Jf) failed to load.');
+            }
         };
 
         window.closeLocker = () => {
